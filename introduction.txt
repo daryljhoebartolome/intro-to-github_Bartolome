@@ -1,0 +1,6 @@
+Name: Daryl Jhoe Bartolome
+Course&Section: BSDSA 2
+Student Number: 25-2809
+
+Hello! This is my first GitHub repository.
+I am learning how to use GitHub for version control.
